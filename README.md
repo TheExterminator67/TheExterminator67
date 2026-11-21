@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Sultan 👋</h1>
 
 <p align="center">
-  <b>Computer Science & Machine Learning</b> · Research Assistant @ Zayed University · Competitive Programmer
+  <b>Computer Science & Machine Learning</b> · Competitive Programmer
   <br/>
   I build intelligent systems — from neural network efficiency research to computer vision pipelines and full-stack apps.
 </p>
@@ -16,7 +16,6 @@
 
 ### 🔭 Right now
 
-- 🧠 **Researching neural network efficiency** as a Research Assistant at Zayed University
 - 👁️ Building **computer vision pipelines** for autonomous vehicles and aerial telemetry
 - ⚙️ Fine-tuning models in **PyTorch** and experimenting with **ensemble methods**
 - 🌐 Shipping full-stack web apps with **Next.js, React & Node**
