@@ -37,8 +37,11 @@
 </p>
 
 **Focus areas:** Machine Learning · Computer Vision · Reinforcement Learning · Algorithms & Data Structures · Full-Stack Development
+### DEEP-ML Stats
 
-[![My ML fingerprint on Deep-ML](https://www.deep-ml.com/api/badge/TheExterminator67.svg?repo=deep-ml&t=Y99mepkklGPR8g)](https://TheExterminator67.github.io/deep-ml/)
+<p align='center'>
+  [![My ML fingerprint on Deep-ML](https://www.deep-ml.com/api/badge/TheExterminator67.svg?repo=deep-ml&t=Y99mepkklGPR8g)](https://TheExterminator67.github.io/deep-ml/)
+</p> 
 
 ### 📈 GitHub Stats
 
